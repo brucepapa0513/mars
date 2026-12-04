@@ -1,0 +1,122 @@
+.gitignore
+  h_5942215ab85d0e 1-8
+README.md
+  h_5942215ab85d0e 1-51
+electron-builder.yml
+  h_5942215ab85d0e 1-33
+electron.vite.config.ts
+  h_5942215ab85d0e 1-32
+package.json
+  h_5942215ab85d0e 1-54
+pnpm-lock.yaml
+  h_5942215ab85d0e 1-4923
+pnpm-workspace.yaml
+  h_5942215ab85d0e 1-4
+scripts/generate-icon.swift
+  h_5942215ab85d0e 1-147
+scripts/install-local.sh
+  h_5942215ab85d0e 1-46
+src/main/__tests__/htmlMeta.test.ts
+  h_5942215ab85d0e 1-64
+src/main/__tests__/updater.test.ts
+  h_5942215ab85d0e 1-99
+src/main/__tests__/vault.test.ts
+  h_5942215ab85d0e 1-163
+src/main/htmlMeta.ts
+  h_5942215ab85d0e 1-88
+src/main/index.ts
+  h_5942215ab85d0e 1-102
+src/main/ipc.ts
+  h_5942215ab85d0e 1-191
+src/main/protocol.ts
+  h_5942215ab85d0e 1-82
+src/main/updater.ts
+  h_5942215ab85d0e 1-176
+src/main/vault.ts
+  h_5942215ab85d0e 1-656
+src/main/vaultPaths.ts
+  h_5942215ab85d0e 1-14
+src/main/watcher.ts
+  h_5942215ab85d0e 1-107
+src/preload/index.ts
+  h_5942215ab85d0e 1-70
+src/renderer/index.html
+  h_5942215ab85d0e 1-16
+src/renderer/src/App.tsx
+  h_5942215ab85d0e 1-54
+src/renderer/src/components/AboutUpdateDialog.tsx
+  h_5942215ab85d0e 1-217
+src/renderer/src/components/CommandPalette.tsx
+  h_5942215ab85d0e 1-154
+src/renderer/src/components/DeleteConfirmDialog.tsx
+  h_5942215ab85d0e 1-63
+src/renderer/src/components/DropOverlay.tsx
+  h_5942215ab85d0e 1-91
+src/renderer/src/components/EditItemDialog.tsx
+  h_5942215ab85d0e 1-109
+src/renderer/src/components/ImportDialog.tsx
+  h_5942215ab85d0e 1-380
+src/renderer/src/components/LibraryView.tsx
+  h_5942215ab85d0e 1-200
+src/renderer/src/components/MarsLogo.tsx
+  h_5942215ab85d0e 1-94
+src/renderer/src/components/Sidebar.tsx
+  h_5942215ab85d0e 1-251
+src/renderer/src/components/ToolCard.tsx
+  h_5942215ab85d0e 1-198
+src/renderer/src/components/ToolRunnerView.tsx
+  h_5942215ab85d0e 1-348
+src/renderer/src/components/ui/badge.tsx
+  h_5942215ab85d0e 1-32
+src/renderer/src/components/ui/button.tsx
+  h_5942215ab85d0e 1-53
+src/renderer/src/components/ui/command.tsx
+  h_5942215ab85d0e 1-122
+src/renderer/src/components/ui/dialog.tsx
+  h_5942215ab85d0e 1-98
+src/renderer/src/components/ui/dropdown-menu.tsx
+  h_5942215ab85d0e 1-66
+src/renderer/src/components/ui/input.tsx
+  h_5942215ab85d0e 1-21
+src/renderer/src/components/ui/scroll-area.tsx
+  h_5942215ab85d0e 1-28
+src/renderer/src/components/ui/separator.tsx
+  h_5942215ab85d0e 1-23
+src/renderer/src/components/ui/tabs.tsx
+  h_5942215ab85d0e 1-49
+src/renderer/src/components/ui/textarea.tsx
+  h_5942215ab85d0e 1-21
+src/renderer/src/components/ui/tooltip.tsx
+  h_5942215ab85d0e 1-27
+src/renderer/src/env.d.ts
+  h_5942215ab85d0e 1-10
+src/renderer/src/lib/utils.ts
+  h_5942215ab85d0e 1-6
+src/renderer/src/main.tsx
+  h_5942215ab85d0e 1-10
+src/renderer/src/stores/useMarsStore.ts
+  h_5942215ab85d0e 1-209
+src/renderer/src/styles/globals.css
+  h_5942215ab85d0e 1-121
+src/shared/types.ts
+  h_5942215ab85d0e 1-138
+tsconfig.json
+  h_5942215ab85d0e 1-7
+tsconfig.node.json
+  h_5942215ab85d0e 1-25
+tsconfig.web.json
+  h_5942215ab85d0e 1-24
+vitest.config.ts
+  h_5942215ab85d0e 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "c540659aabecc92cfec60f0a6150012d3114b09a",
+  "prompts": {},
+  "humans": {
+    "h_5942215ab85d0e": {
+      "author": "bruceguo0513 <chenhui.gch@antgroup.com>"
+    }
+  }
+}
